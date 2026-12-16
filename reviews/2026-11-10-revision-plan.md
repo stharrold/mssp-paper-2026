@@ -1,5 +1,8 @@
 # Revision after the 2026-11-10 assessment: implementation plan
 
+> **Not carried out.** The project was closed on 2026-12-16 before any task started, so the assessment's recomputed
+> numbers remain unverified.
+
 > **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development (recommended) or
 > superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox (`- [ ]`) syntax for tracking.
 
