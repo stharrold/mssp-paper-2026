@@ -24,6 +24,22 @@ Research* (i-JMR) as a JMIR Original Paper (release `v1.2.0`), which did not acc
 | BMC Health Services Research | 1 | 2026-10-30 | Research article, collection "Implementing value-based care payment models in diverse health systems"; submission 4da9e43f-ce07-405e-b4d5-e76ae011bc7c; technical amendments requested 2026-11-01 | `paper.docx` 60231bf5716cfb01..., Additional file 1 d3c7ca188b52cdff..., Additional file 2 c0eda0829c9dc1c3..., `cover-letter.docx` 21f4686ed6f1288c... | release v1.3.0 ([doi:10.5281/zenodo.23809467](https://doi.org/10.5281/zenodo.23809467)) |
 | BMC Health Services Research | 1, amended | 2026-11-01 | the same submission, resubmitted with the technical amendments; technical check passed 2026-11-02; preprint posted 2026-11-16; **not accepted 2026-12-16** | `paper.docx` 723b0df08b3f4fae...; the other files as above; the STROBE checklist under Related Files | release v1.3.1 ([doi:10.5281/zenodo.23859372](https://doi.org/10.5281/zenodo.23859372)) |
 
+### If resumed, start here
+
+**Open question: the spending comparison (H4).** The independent assessment of 2026-11-10
+([concern 2](reviews/2026-11-10-critical-assessment.md)) says the registered estimator is skewed, because early renewers
+and the comparison group do not contribute the same mix of performance years. Its recalculation, aligned by year, gave a
+different estimate and interval but the same verdict, no detectable difference. Nobody has verified this, and it could be
+wrong. The preprint carries the registered estimate.
+
+1. Run that one check: Tasks 1 (branches and guard only) and 2 (`h4_year_aligned.py`) of the
+   [revision plan](reviews/2026-11-10-revision-plan.md), as post hoc work in the study repository. The registered result
+   stays as it is.
+2. If the concern holds, add a short note here and to the post. If it does not, record that beside the assessment.
+3. The assessment's other concerns are also unanswered; the plan covers them, but only this check comes first.
+
+### Submission history
+
 JMIR Preprints was opted into at the i-JMR submission, but no preprint was posted. At BMC the author opted into Research
 Square's In Review, and the preprint was posted on 2026-11-16 as version 1
 ([doi:10.21203/rs.3.rs-11565926/v1](https://doi.org/10.21203/rs.3.rs-11565926/v1), CC BY 4.0). It is the amended

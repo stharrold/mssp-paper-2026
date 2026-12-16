@@ -4,6 +4,7 @@ Guidance for AI coding agents working in this repository. Read `README.md` first
 
 **Closed 2026-12-16** (author's decision, after BMC Health Services Research did not accept the paper): start no revision
 or submission unless the author reopens it. `reviews/2026-11-10-revision-plan.md` was never started.
+If it is reopened, resume at "If resumed, start here" in `README.md`: the unverified concern about the H4 spending estimate.
 
 ## Rules
 
