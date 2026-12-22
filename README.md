@@ -38,6 +38,28 @@ wrong. The preprint carries the registered estimate.
 2. If the concern holds, add a short note here and to the post. If it does not, record that beside the assessment.
 3. The assessment's other concerns are also unanswered; the plan covers them, but only this check comes first.
 
+**What a new session needs to know beyond that:**
+
+- **Where things stand.** Everything is pushed and nothing is in progress: no `revision-1` branch, no post hoc branch
+  in the study repository, no response file. The plan's Task 1 creates them. The 40 CMS files are fetched again with the
+  study's `fetch_snapshot.py` if the local cache is gone (see Reproduce).
+- **The plan was written while the paper was in peer review, so parts of it are out of date.** There is no editor to ask
+  about a title change and no journal decision to wait for (its "author decisions" and constraint 11), and its Stage 2
+  assumes BMC's format and 350-word abstract. Choose a venue before Stage 2 and reread its rules; BMC's are in
+  `standards/bmc-hsr/`.
+- **Decisions the author never made.** The plan's four author decisions (title, keywords, a `DEVIATIONS.md` entry, when
+  Stage 2 runs) and how to run it. The suggestions on the table were: fresh agents for the plan's Tasks 2 to 8 and one
+  session for the rest; and a title that keeps the topic without the motive, "Early renewal of accountable care
+  organization agreements and benchmark resets in the Medicare Shared Savings Program: a preregistered retrospective
+  cohort study".
+- **The journal's review is a second input, kept privately.** Read the private repository's README first
+  (`../mssp-paper-2026-private`, on the author's machine only); it lists what to read before revising. Nothing from it
+  is copied here.
+- **Known limits of the reference audit** are listed in [`references/AUDIT.md`](references/AUDIT.md); close them before
+  another submission.
+- **A new submission is a new release.** Tags up to `v1.3.1` stay frozen, and the preprint (version 1) stays public; a
+  revised manuscript could be posted there as version 2.
+
 ### Submission history
 
 JMIR Preprints was opted into at the i-JMR submission, but no preprint was posted. At BMC the author opted into Research
